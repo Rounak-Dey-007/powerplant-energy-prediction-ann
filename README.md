@@ -6,5 +6,6 @@ Combined Cycle Power Plants generate electricity using both gas and steam turbin
 
 # 📊 Dataset
 The dataset consists of 9,568 data points collected from a Combined Cycle Power Plant over 6 years (2006–2011).
-File: powerplant_data.csv
-Source: UCI Machine Learning Repository — Combined Cycle Power Plant Dataset
+
+## File: powerplant_data.csv
+## Source: UCI Machine Learning Repository — Combined Cycle Power Plant Dataset
